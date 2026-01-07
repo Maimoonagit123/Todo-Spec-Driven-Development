@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+env/
+.venv/
+venv/
+lib/
+lib64/
+Python.h
+*.so
+*.egg
+*.egg-info
+.coverage
+.pytest_cache/
+htmlcov/
+.nox/
+.tox/
+dist/
+build/
+*.whl
+
+# Specific to uv
+.uv/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+*~
